@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+    // Configuración del compilador de Compose mediante el plugin de Kotlin
     alias(libs.plugins.kotlin.compose)
 }
 
